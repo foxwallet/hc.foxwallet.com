@@ -21,7 +21,21 @@ Account derivation rules follow the standard [BIP44](https://github.com/bitcoin/
 ## Multiple Seeds Supported
 [FoxWallet](https://foxwallet.com) supports creating or importing multiple sets of seed phrases. Importing a 24-word seed phrase is also acceptable. Users can easily switch between different wallets on the "Wallets" page.
 
-## Importing/Exporting Private Keys
-Private keys generated in other wallets can also be imported into [FoxWallet](https://foxwallet.com). However, these accounts cannot enjoy the features of multi-chain and multi-accounts.
+## Importing Private Keys
+Private keys generated in other wallets can also be imported into [FoxWallet](https://foxwallet.com). However, these accounts cannot enjoy the features of multi-chain and multi-accounts, and you must create a seed-phrase wallet first.
 
-Users can also export the private keys of accounts generated in [FoxWallet](https://foxwallet.com), and use them elsewhere.
+You can import your private key in the app by following these steps:  
+
+1.  Go to "Me" -> "Settings"
+2.  Click the "Switch Wallet" button
+3.  Click the "Add wallet" button.
+4.  Select "Import private key" and choose the network
+
+
+## Exporting Private Keys
+You can export your private key in the app by following these steps:  
+
+1.  Go to "Me" -> "Accounts"
+2.  Select your account (e.g., "account-N").
+3.  Click the "..." icon.
+4.  Select "Export private key" and enter your password.
