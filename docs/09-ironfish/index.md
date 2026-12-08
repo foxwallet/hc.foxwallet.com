@@ -1,5 +1,5 @@
 ---
-title: IronFish Wallet | IRON Wallet
+title: Iron Fish (IRON) Wallet | FoxWallet
 sidebar_label: Iron Fish
 keywords:
   - Iron Fish wallet
@@ -21,7 +21,7 @@ keywords:
 
 [Iron Fish](https://ironfish.network/) is a decentralized, proof-of-work (PoW) based, censorship-resistant, and publicly accessible blockchain project. It is designed to support strong privacy guarantees on every transaction.
 
-**FoxWallet is the first Iron Fish Light wallet, the best IRON wallet.**
+**FoxWallet is the first Iron Fish Light wallet, the best light wallet for Iron Fish (IRON).**
 
 ## Usage
 
